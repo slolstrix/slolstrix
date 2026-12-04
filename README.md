@@ -1,45 +1,41 @@
-![Field Notes by Slols. A stippled workstation on warm paper, with charcoal ink and vermilion accents.](./field-notes-cover.svg)
+<div align="center">
+  <img src="./console-core.svg" width="100%" alt="Slols Developer Console: an isometric processor on a dark circuit board with cyan traces.">
+  <h1>Developer tools. Workflow software.</h1>
+  <p>I build open-source command-line tools and web apps that make it easier to carry work forward.</p>
+  <p><a href="https://github.com/slolstrix#tech-stack"><kbd>STACK</kbd></a> &nbsp; <a href="https://github.com/slolstrix#featured-projects"><kbd>PROJECTS</kbd></a> &nbsp; <a href="https://github.com/slolstrix#public-activity"><kbd>ACTIVITY</kbd></a></p>
+</div>
 
-# A notebook for software that gets used.
+## Tech stack
 
-I'm Slols. I build open-source tools for handing off software work and keeping client projects organized.
+<div align="center">
+  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Python"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js"></p>
+  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="42" height="42" alt="Bootstrap"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite"></p>
+</div>
 
-[**01 / Tools**](https://github.com/slolstrix#01--tools-of-the-trade) &nbsp;·&nbsp; [**02 / Case studies**](https://github.com/slolstrix#02--case-studies) &nbsp;·&nbsp; [**03 / Activity**](https://github.com/slolstrix#03--activity)
+**Languages:** Python, JavaScript, TypeScript.  
+**Web:** HTML, CSS, Bootstrap.  
+**Runtime & data:** Node.js, SQLite, Drizzle ORM.
 
----
+## Featured projects
 
-## 01 / Tools of the trade
+<img src="./console-modules.svg" width="100%" alt="Continuidade Kit: terminal validation result. Clicau CRM: leads to projects to payments workflow diagram.">
 
-![Language index: Python, JavaScript, and TypeScript.](./field-notes-languages.svg)
+### 01 / Continuidade Kit
 
-- **CLI and validation:** Python
-- **Interfaces and web apps:** JavaScript, TypeScript, HTML, CSS, Bootstrap
-- **Runtime and persistence:** Node.js, SQLite, Drizzle ORM
+**Portable project handoffs.** A dependency-free Python CLI validates a JSON checkpoint and renders Markdown with the goal, decisions, and next steps. It runs offline without reading the original conversation.
 
-## 02 / Case studies
+[**Source ↗**](https://github.com/slolstrix/continuidade-kit) &nbsp;·&nbsp; [**Run the pilot ↗**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
 
-![Two technical illustrations: a document handoff for Continuidade Kit, and a client-work board for Clicau CRM.](./field-notes-plates.svg)
+### 02 / Clicau CRM
 
-### 01. Continuidade Kit
+**Client work in one place.** An open-source CRM for freelancers and small agencies, covering contacts, proposals, project tasks, and receivables. The local demo uses fictional data.
 
-**Problem.** A chat history is a poor handoff document. The next person needs the decisions and next steps, not the whole transcript.
+[**Source ↗**](https://github.com/slolstrix/clicau-crm) &nbsp;·&nbsp; [**Try the local demo ↗**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
 
-**Build.** An offline Python CLI validates a JSON checkpoint and renders a Markdown handoff. No external dependencies, account, or access to the original chat are required.
+## Public activity
 
-[**Repository ↗**](https://github.com/slolstrix/continuidade-kit) &nbsp;·&nbsp; [**Run the pilot ↗**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
+[**GitHub contributions ↗**](https://github.com/slolstrix#js-contribution-activity) &nbsp;·&nbsp; [**Public repositories ↗**](https://github.com/slolstrix?tab=repositories)
 
-### 02. Clicau CRM
+Feedback: [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)
 
-**Problem.** Contacts, proposals, tasks, and payments often end up in separate places when a small team manages client work.
-
-**Build.** An open-source workspace built with JavaScript, Node.js, and SQLite. The local demo lets you explore the workflow with fictional records.
-
-[**Repository ↗**](https://github.com/slolstrix/clicau-crm) &nbsp;·&nbsp; [**Local demo ↗**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
-
----
-
-## 03 / Activity
-
-[**Contribution history ↗**](https://github.com/slolstrix#js-contribution-activity) &nbsp;·&nbsp; [**Public repositories ↗**](https://github.com/slolstrix?tab=repositories)
-
-Feedback is welcome in the [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) or [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues). A small reproducible example helps more than a long log.
+<sub>Technology icons: <a href="https://github.com/devicons/devicon">Devicon</a>. Console artwork created for this profile.</sub>
