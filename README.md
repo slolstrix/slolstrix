@@ -18,9 +18,12 @@
 
 ## Featured projects
 
-<img src="./featured-projects-pair.svg" width="100%" alt="Continuidade Kit and Clicau CRM side by side. Continuidade Kit is a Python CLI for Markdown handoffs. Clicau CRM is a JavaScript web app for managing client work.">
-
-**Continuidade Kit:** <a href="https://github.com/slolstrix/continuidade-kit" aria-label="View repository for Continuidade Kit"><kbd>View repository</kbd></a> · **Clicau CRM:** <a href="https://github.com/slolstrix/clicau-crm" aria-label="View repository for Clicau CRM"><kbd>View repository</kbd></a>
+<table width="100%">
+<tr>
+<td width="50%" align="center"><a href="https://github.com/slolstrix/continuidade-kit"><img width="100%" src="./featured-continuidade-kit-repository.svg" alt="Continuidade Kit: View repository"></a></td>
+<td width="50%" align="center"><a href="https://github.com/slolstrix/clicau-crm"><img width="100%" src="./featured-clicau-crm-repository.svg" alt="Clicau CRM: View repository"></a></td>
+</tr>
+</table>
 
 **Try it:** [Continuidade Kit pilot](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md) · [Clicau CRM local demo](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
 
