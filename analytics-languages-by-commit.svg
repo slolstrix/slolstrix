@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" role="img" aria-labelledby="title desc">
+<title id="title">Top Languages by Commit</title>
+<desc id="desc">Default-branch commit counts grouped by the main language of each repository, not individual commit authors or file languages. TypeScript: 2,642; JavaScript: 179; Python: 3; PowerShell: 2.</desc>
+<rect width="340" height="200" rx="7" fill="#1a1b26"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+<text x="20" y="34" font-size="18" font-weight="600" fill="#7aa2f7">Top Languages by Commit</text>
+<rect x="20" y="62" width="9" height="9" rx="2" fill="#7aa2f7"/><text x="37" y="71" font-size="14" fill="#c0caf5">TypeScript</text><text x="179" y="71" text-anchor="end" font-family="monospace" font-size="13" fill="#a9b1d6">2,642</text>
+<rect x="20" y="89" width="9" height="9" rx="2" fill="#f7df77"/><text x="37" y="98" font-size="14" fill="#c0caf5">JavaScript</text><text x="179" y="98" text-anchor="end" font-family="monospace" font-size="13" fill="#a9b1d6">179</text>
+<rect x="20" y="116" width="9" height="9" rx="2" fill="#73daca"/><text x="37" y="125" font-size="14" fill="#c0caf5">Python</text><text x="179" y="125" text-anchor="end" font-family="monospace" font-size="13" fill="#a9b1d6">3</text>
+<rect x="20" y="143" width="9" height="9" rx="2" fill="#bb9af7"/><text x="37" y="152" font-size="14" fill="#c0caf5">PowerShell</text><text x="179" y="152" text-anchor="end" font-family="monospace" font-size="13" fill="#a9b1d6">2</text>
+<circle cx="263" cy="111" r="45" fill="none" stroke="#303348" stroke-width="13"/>
+<circle cx="263" cy="111" r="45" fill="none" stroke="#7aa2f7" stroke-width="13" stroke-dasharray="262.33401 20.40933" stroke-dashoffset="0.00000" transform="rotate(-90 263 111)"/>
+<circle cx="263" cy="111" r="45" fill="none" stroke="#f7df77" stroke-width="13" stroke-dasharray="15.90908 266.83426" stroke-dashoffset="-264.33401" transform="rotate(-90 263 111)"/>
+<circle cx="263" cy="111" r="45" fill="none" stroke="#73daca" stroke-width="13" stroke-dasharray="0.24012 282.50322" stroke-dashoffset="-282.24309" transform="rotate(-90 263 111)"/>
+<circle cx="263" cy="111" r="45" fill="none" stroke="#bb9af7" stroke-width="13" stroke-dasharray="0.16008 282.58326" stroke-dashoffset="-282.54324" transform="rotate(-90 263 111)"/>
+<text x="263" y="114" text-anchor="middle" font-weight="700" font-size="23" fill="#c0caf5">2,826</text>
+<text x="263" y="132" text-anchor="middle" font-size="11" fill="#a9b1d6">commits</text>
+</g>
+</svg>
