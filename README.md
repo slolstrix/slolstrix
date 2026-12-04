@@ -50,8 +50,4 @@
   <img width="49%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
 </div>
 
-<sub>Public activity summarized by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>. Totals can differ from GitHub’s native counts. <a href="https://github.com/slolstrix#js-contribution-activity-description">View the native contribution graph</a>.</sub>
-
 Feedback: [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)
-
-<sub>Technology icons by <a href="https://github.com/devicons/devicon">Devicon</a>. Workbench illustrations drawn for this profile.</sub>
