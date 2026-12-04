@@ -71,7 +71,7 @@ python3 continuidade.py render exemplo.json --lang en
 
 ## Tooling badges
 
-<img src="./workbench-badges.svg" width="100%" alt="Python, JavaScript, TypeScript, Node.js, HTML5, CSS3, Bootstrap, SQLite, and Drizzle ORM.">
+<img src="./tooling-badges-catalog.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, and Cloudflare.">
 
 ## GitHub analytics
 
