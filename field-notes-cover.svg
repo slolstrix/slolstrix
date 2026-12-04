@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">Field Notes by Slols</title><desc id="desc">Editorial cover in warm paper, black ink, and vermilion, with a stippled terminal illustration.</desc>
+<defs><pattern id="dot" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.15" fill="#282420"/></pattern><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#a09582" fill="none" stroke-width=".6"/></pattern></defs>
+<rect width="1000" height="350" fill="#f1e9da"/><rect x="12" y="12" width="976" height="326" fill="none" stroke="#2b2622" stroke-width="1"/>
+<path d="M32 62H968M32 304H968" fill="none" stroke="#2b2622" stroke-width="2"/>
+<g font-family="monospace" font-weight="700" font-size="20" letter-spacing="3" fill="#2b2622"><text x="32" y="45">SLOLS / DEVELOPER PORTFOLIO</text><text x="968" y="45" text-anchor="end">ISSUE 01</text></g>
+<g font-family="Georgia,serif" fill="#26211e" font-size="106" font-weight="700" letter-spacing="-6"><text x="34" y="163">Field</text><text x="32" y="260">Notes.</text></g>
+<path d="M373 111v157" stroke="#b43122" stroke-width="4"/><g font-family="monospace" font-weight="700" font-size="20" fill="#9e2b1e" letter-spacing="1.5"><text x="392" y="157">OPEN SOURCE</text><text x="392" y="190">TOOLS FOR</text><text x="392" y="223">REAL WORK</text></g>
+<rect x="616" y="71" width="352" height="226" fill="url(#grid)" opacity=".65"/>
+<path d="M638 239l136-107 170 78-137 86z" fill="#dfd4c0"/><path d="M638 239l136-107 170 78-137 86z" fill="url(#dot)"/>
+<g stroke="#322b24" stroke-width="3" stroke-linejoin="round"><path d="M660 118l135-30 92 36-135 34z" fill="#e2d7c4"/><path d="M752 158l135-34v96l-135 43z" fill="#bfb09a"/><path d="M752 158l135-34v96l-135 43z" fill="url(#dot)"/><path d="M660 118l92 40v105l-92-50z" fill="#2b2622"/><path d="M671 138l67 29v67l-67-34z" fill="#f4ead7"/><path d="M765 250l105-37 55 28-109 42z" fill="#e0d4bf"/><path d="M782 251l76-26m-60 32 75-26m-62 32 77-28m-64 34 77-29" fill="none" stroke-width="1.5"/></g>
+<path d="M682 157l14 14-14 5m18 7 19 9" fill="none" stroke="#b43122" stroke-width="3"/>
+<g font-family="monospace" font-size="18" font-weight="700" fill="#302820" letter-spacing="2"><text x="32" y="329">@SLOLSTRIX</text><text x="968" y="329" text-anchor="end">FIG 01 / THE WORKSTATION</text></g>
+</svg>
