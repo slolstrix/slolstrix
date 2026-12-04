@@ -33,12 +33,10 @@
 
 ## Featured projects
 
-<table width="100%">
-<tr>
-<td width="50%" align="center"><a href="https://github.com/slolstrix/continuidade-kit"><img width="100%" src="./featured-continuidade-kit-repository.svg" alt="Continuidade Kit: View repository"></a></td>
-<td width="50%" align="center"><a href="https://github.com/slolstrix/clicau-crm"><img width="100%" src="./featured-clicau-crm-repository.svg" alt="Clicau CRM: View repository"></a></td>
-</tr>
-</table>
+<div align="center">
+  <a href="https://github.com/slolstrix/continuidade-kit"><img width="49%" src="./featured-continuidade-kit-repository.svg" alt="Continuidade Kit: View repository"></a>
+  <a href="https://github.com/slolstrix/clicau-crm"><img width="49%" src="./featured-clicau-crm-repository.svg" alt="Clicau CRM: View repository"></a>
+</div>
 
 <details>
 <summary><b>01 / Continuidade Kit: from JSON to a handoff</b></summary>
