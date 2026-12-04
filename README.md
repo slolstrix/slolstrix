@@ -18,11 +18,9 @@
 
 ## Featured projects
 
-<div align="center">
-  <a href="https://github.com/slolstrix/continuidade-kit"><img src="./featured-continuidade-kit.svg" width="48.5%" alt="Project 01: Continuidade Kit. An offline Python CLI turns a JSON checkpoint into a Markdown handoff. View repository."></a>
-  &nbsp;
-  <a href="https://github.com/slolstrix/clicau-crm"><img src="./featured-clicau-crm.svg" width="48.5%" alt="Project 02: Clicau CRM. A JavaScript web app for managing client work from contact to payment. View repository."></a>
-</div>
+<img src="./featured-projects-pair.svg" width="100%" alt="Continuidade Kit and Clicau CRM side by side. Continuidade Kit is a Python CLI for Markdown handoffs. Clicau CRM is a JavaScript web app for managing client work.">
+
+**Continuidade Kit:** <a href="https://github.com/slolstrix/continuidade-kit" aria-label="View repository for Continuidade Kit"><kbd>View repository</kbd></a> · **Clicau CRM:** <a href="https://github.com/slolstrix/clicau-crm" aria-label="View repository for Clicau CRM"><kbd>View repository</kbd></a>
 
 **Try it:** [Continuidade Kit pilot](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md) · [Clicau CRM local demo](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
 
