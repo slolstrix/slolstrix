@@ -40,8 +40,6 @@
 </tr>
 </table>
 
-**Try it:** [Continuidade Kit pilot](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md) · [Clicau CRM local demo](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
-
 <details>
 <summary><b>01 / Continuidade Kit: from JSON to a handoff</b></summary>
 
