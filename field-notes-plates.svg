@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Two open-source project studies</title><desc id="desc">A handoff diagram for Continuidade Kit and a workflow diagram for Clicau CRM.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 6L6 0M5 7L7 5" fill="none" stroke="#534c40" stroke-width="1"/></pattern></defs>
+<rect width="1000" height="280" fill="#efe7d8"/><rect x="12" y="12" width="976" height="256" fill="none" stroke="#29241e"/>
+<path d="M500 12v256M12 66h976M12 222h976" stroke="#29241e" fill="none"/>
+<g font-family="monospace" font-size="22" font-weight="700" fill="#9b2f23"><text x="33" y="47">PLATE 01 / HANDOFF</text><text x="521" y="47">PLATE 02 / CLIENT WORK</text></g>
+<path d="M80 98h107v91H80zM313 98h107v91H313z" fill="#ddd0ba" stroke="#29241e" stroke-width="2"/><path d="M91 88h95v88H91zM303 89h104v87H303z" fill="#fff6e7" stroke="#29241e" stroke-width="2"/>
+<path d="M99 111h64m-64 13h64m-64 13h38m172-17v43m24-51h58m-58 13h58m-58 13h35" stroke="#716554" fill="none" stroke-width="2"/>
+<path d="M201 138h78m-16-13 16 13-16 13" stroke="#a53223" stroke-width="4" fill="none"/>
+<rect x="557" y="91" width="353" height="108" fill="#ddd0ba" stroke="#29241e" stroke-width="2"/><rect x="546" y="81" width="353" height="108" fill="#fff6e7" stroke="#29241e" stroke-width="2"/>
+<path d="M546 110h353m-247 0v79m106-79v79" fill="none" stroke="#29241e"/>
+<g fill="url(#hatch)" stroke="#766d5f"><rect x="560" y="126" width="78" height="13"/><rect x="560" y="152" width="64" height="13"/><rect x="665" y="126" width="78" height="13"/><rect x="771" y="126" width="83" height="13"/></g>
+<circle cx="881" cy="96" r="5" fill="#a53223"/><path d="M773 163h76" stroke="#a53223" stroke-width="3"/>
+<g font-family="Georgia,serif" fill="#29241e" font-weight="700" font-size="31"><text x="33" y="253">Continuidade Kit</text><text x="521" y="253">Clicau CRM</text></g>
+</svg>
