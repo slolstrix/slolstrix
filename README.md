@@ -16,6 +16,21 @@
 **Web:** HTML, CSS, Bootstrap.  
 **Runtime & data:** Node.js, SQLite, Drizzle ORM.
 
+### Additional tools
+
+<div align="center">
+  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" width="30" height="30" alt="PowerShell"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="30" height="30" alt="Linux"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="30" height="30" alt="Git"> &nbsp; <img src="https://cdn.simpleicons.org/github/9CAAC0" width="30" height="30" alt="GitHub"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="30" height="30" alt="VS Code"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original.svg" width="30" height="30" alt="npm"></p>
+  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="30" height="30" alt="Docker"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="30" height="30" alt="Postman"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30" height="30" alt="React"> &nbsp; <img src="https://cdn.simpleicons.org/nextdotjs/9CAAC0" width="30" height="30" alt="Next.js"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="30" height="30" alt="Vite"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="30" height="30" alt="Tailwind CSS"></p>
+  <p><img src="https://cdn.simpleicons.org/express/9CAAC0" width="30" height="30" alt="Express"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="PostgreSQL"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="30" height="30" alt="MySQL"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" width="30" height="30" alt="Playwright"> &nbsp; <img src="https://cdn.simpleicons.org/vercel/9CAAC0" width="30" height="30" alt="Vercel"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" width="30" height="30" alt="Cloudflare"></p>
+</div>
+
+**Shell & OS:** PowerShell, Windows Terminal, Linux.  
+**Development workflow:** Git, GitHub, VS Code, npm, Docker.  
+**Frontend:** React, Next.js, Vite, Tailwind CSS.  
+**Backend & APIs:** Express, REST APIs, Postman.  
+**Databases:** SQL, PostgreSQL, MySQL.  
+**Testing & deployment:** Playwright, Vercel, Cloudflare.
+
 ## Featured projects
 
 <table width="100%">
