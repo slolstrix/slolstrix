@@ -43,7 +43,7 @@
 <div align="center">
   <img width="98%" alt="Profile overview and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
   <br>
-  <img width="49%" alt="Top languages by public repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+  <img width="49%" alt="Top languages by repository: JavaScript, TypeScript, PowerShell, and Python. Aggregated snapshot of public and private repositories." src="./analytics-top-languages.svg">
   <img width="49%" alt="Commits by hour in Brasília time (UTC−3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
   <br>
   <img width="49%" alt="GitHub stats: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
