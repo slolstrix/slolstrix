@@ -40,9 +40,17 @@
 
 ## GitHub analytics
 
-<img src="./workbench-analytics.svg" width="100%" alt="GitHub snapshot for December 1–4, 2026: 9 Clicau CRM commits and 3 Continuidade Kit commits, for a total of 12 across the two featured repositories.">
+<div align="center">
+  <img width="98%" alt="Profile overview and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+  <br>
+  <img width="49%" alt="Top languages by public repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+  <img width="49%" alt="Commits by hour in Brasília time (UTC−3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+  <br>
+  <img width="49%" alt="GitHub stats: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+  <img width="49%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+</div>
 
-Snapshot of the two featured repositories, not an account-wide total. [**Live contribution graph**](https://github.com/slolstrix#js-contribution-activity-description) · [**Browse repositories**](https://github.com/slolstrix?tab=repositories)
+<sub>Public activity summarized by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>. Totals can differ from GitHub’s native counts. <a href="https://github.com/slolstrix#js-contribution-activity-description">View the native contribution graph</a>.</sub>
 
 Feedback: [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)
 
