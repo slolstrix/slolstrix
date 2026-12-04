@@ -1,37 +1,45 @@
 <div align="center">
   <img src="./slols-orbital-banner.svg" alt="Slols, open-source portfolio, @slolstrix" width="100%">
-  <h1>Build. Document. Pick up where you left off.</h1>
-  <p>Open-source developer tools and workflow software.</p>
-  <p><a href="https://github.com/slolstrix#featured-projects"><strong>Projects</strong></a> &nbsp;·&nbsp; <a href="https://github.com/slolstrix#tech-stack"><strong>Tech stack</strong></a> &nbsp;·&nbsp; <a href="https://github.com/slolstrix?tab=repositories"><strong>Repositories ↗</strong></a></p>
+  <h1>Small tools. Better workflows.</h1>
+  <p><strong>Open-source software for developers, freelancers, and small teams.</strong></p>
+  <p><a href="https://github.com/slolstrix#selected-work"><kbd>01 · Projects</kbd></a> &nbsp; <a href="https://github.com/slolstrix#workbench"><kbd>02 · Workbench</kbd></a> &nbsp; <a href="https://github.com/slolstrix#tech-stack"><kbd>03 · Stack</kbd></a></p>
 </div>
 
----
-
-## About
-
-I build tools for the parts of work that are easy to lose track of: why a decision was made, what to do next, and what still needs checking. My projects focus on portable handoffs and simpler workflows for small teams.
-
-## Featured projects
+## Selected work
 
 <p align="center">
   <a href="https://github.com/slolstrix/continuidade-kit"><img src="./slols-continuidade-card.svg" width="48%" alt="Continuidade Kit, offline Python CLI"></a>
   <a href="https://github.com/slolstrix/clicau-crm"><img src="./slols-clicau-card.svg" width="48%" alt="Clicau CRM, workspace for small teams"></a>
 </p>
 
-**Continuidade Kit** turns a validated JSON checkpoint into a Markdown handoff so you can resume a task without the original chat. It runs offline and has no external dependencies. [Run the pilot ↗](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
+**01 / Continuidade Kit** — Pick up a task on another machine without rebuilding the context. The offline Python CLI turns a validated JSON checkpoint into a Markdown brief. [**Run the pilot ↗**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
 
-**Clicau CRM** helps freelancers and small agencies manage contacts, proposals, projects, and payments due. The local demo uses fictional data. [Try the local demo ↗](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
+**02 / Clicau CRM** — Track contacts, proposals, project tasks, and payments due in one place. The local demo uses fictional records. [**Open the demo instructions ↗**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
+
+## Workbench
+
+<img src="./slols-workbench.svg" width="100%" alt="Workbench: verified Python CLI result, fictional CRM demo with five leads, three tasks, one project and two receivables, and a December 4, 2026 snapshot of public commits: three for Continuidade Kit and nine for Clicau CRM.">
+
+<sub>The terminal shows real CLI output. CRM figures come from the fictional demo seed. Commit counts are a dated snapshot, not live usage or adoption metrics.</sub>
+
+<details>
+<summary><strong>Reproduce the project demos</strong></summary>
+
+- **Continuidade Kit:** From the repository folder, run <code>python3 continuidade.py check exemplo.json</code>, then <code>python3 continuidade.py render exemplo.json --lang en</code>. See the [pilot guide](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md) for Windows and for handing off your own sample task.
+- **Clicau CRM:** Follow the [local setup](https://github.com/slolstrix/clicau-crm#como-rodar-localmente), then open <code>/studio?demo=1</code>. The demo has no real client records.
+
+</details>
+
+[**Live GitHub activity ↗**](https://github.com/slolstrix#js-contribution-activity) &nbsp;·&nbsp; [**All repositories ↗**](https://github.com/slolstrix?tab=repositories)
 
 ## Tech stack
 
 <p align="center"><img src="./slols-stack.svg" width="100%" alt="Python, JavaScript, TypeScript, Node.js, SQLite, HTML and CSS"></p>
 
-**Also used:** Bootstrap and Drizzle ORM. The stack above reflects the work showcased here.
+**Also used:** Bootstrap and Drizzle ORM.
 
----
+## What I care about
 
-## Explore & contribute
+Software should be easy to pick up again. I care about readable handoffs, local demos, and documentation that lets someone reproduce the result without guessing.
 
-Tried one of these tools? A short, reproducible example is the best way to tell me what worked or what still got in the way.
-
-[Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) &nbsp;·&nbsp; [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues) &nbsp;·&nbsp; [GitHub activity](https://github.com/slolstrix#js-contribution-activity)
+[**Give feedback on Continuidade Kit ↗**](https://github.com/slolstrix/continuidade-kit/issues) &nbsp;·&nbsp; [**Give feedback on Clicau CRM ↗**](https://github.com/slolstrix/clicau-crm/issues)
