@@ -18,21 +18,40 @@
 
 ## Featured projects
 
-### 01 / Continuidade Kit
+<div align="center">
+  <a href="https://github.com/slolstrix/continuidade-kit"><img src="./featured-continuidade-kit.svg" width="48.5%" alt="Project 01: Continuidade Kit. An offline Python CLI turns a JSON checkpoint into a Markdown handoff. View repository."></a>
+  &nbsp;
+  <a href="https://github.com/slolstrix/clicau-crm"><img src="./featured-clicau-crm.svg" width="48.5%" alt="Project 02: Clicau CRM. A JavaScript web app for managing client work from contact to payment. View repository."></a>
+</div>
 
-<a href="https://github.com/slolstrix/continuidade-kit"><img src="./workbench-cli.svg" width="100%" alt="Continuidade Kit workflow: checkpoint.json becomes a Markdown handoff with goals, decisions, and next steps."></a>
+**Try it:** [Continuidade Kit pilot](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md) · [Clicau CRM local demo](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
 
-**Pick up a project without replaying its history.** An offline Python CLI validates a JSON checkpoint and turns it into a Markdown handoff. No dependencies or access to the original conversation required.
+<details>
+<summary><b>01 / Continuidade Kit: from JSON to a handoff</b></summary>
 
-[**Browse the source**](https://github.com/slolstrix/continuidade-kit) · [**Run the pilot**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
+**Use it when** you need to resume work in a new session or pass a project to someone else without sharing the original conversation. It reads only the JSON file you choose and runs offline, with no third-party Python dependencies.
 
-### 02 / Clicau CRM
+**Input:** a checkpoint with the project goal, decisions, and next steps. **Output:** a portable Markdown brief. From the repository directory, try:
 
-<a href="https://github.com/slolstrix/clicau-crm"><img src="./workbench-crm.svg" width="100%" alt="Illustrated Clicau CRM workflow with fictional data: a client record, a website project, and an invoice."></a>
+```sh
+python3 continuidade.py check exemplo.json
+python3 continuidade.py render exemplo.json --lang en
+```
 
-**Track client work from first contact to payment.** An open-source CRM for freelancers and small agencies, with contacts, proposals, project tasks, and receivables. The local demo uses fictional data.
+[Open the sample checkpoint](https://github.com/slolstrix/continuidade-kit/blob/main/exemplo.json) · [Read the pilot walkthrough](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
 
-[**Browse the source**](https://github.com/slolstrix/clicau-crm) · [**Try the local demo**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
+</details>
+
+<details>
+<summary><b>02 / Clicau CRM: from first contact to payment</b></summary>
+
+**Use it when** client work is spread across notes and spreadsheets. Clicau brings contacts, proposals, project tasks, and receivables into one workspace.
+
+**Try the demo locally:** follow the repository setup, then open `http://127.0.0.1:5199/studio?demo=1`. The guided tour uses fictional data, keeps demo storage separate, and supports a Portuguese or English interface.
+
+[Read the demo setup](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o) · [Browse the source](https://github.com/slolstrix/clicau-crm)
+
+</details>
 
 ## Tooling badges
 
