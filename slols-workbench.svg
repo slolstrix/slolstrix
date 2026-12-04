@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" width="880" height="640" role="img" aria-labelledby="title desc">
+<title id="title">Slols Workbench and public work snapshot</title><desc id="desc">Verified Python CLI output, fictional CRM demo records, and public commit counts for the two featured projects on December 4, 2026.</desc>
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#241935"/><stop offset="1" stop-color="#111626"/></linearGradient><linearGradient id="gold"><stop stop-color="#da9cfc"/><stop offset="1" stop-color="#ffcb87"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#a481ba" stroke-opacity=".14"/></pattern></defs>
+<rect x="2" y="2" width="876" height="636" rx="25" fill="url(#bg)" stroke="#715784" stroke-width="2"/>
+<path d="M647 3h206q24 0 24 24v92H647z" fill="url(#grid)"/>
+<path d="M742 61h29l23-23h40m-11 55h25" stroke="#e2b0ed" stroke-width="2" opacity=".5" fill="none"/><circle cx="794" cy="38" r="5" fill="#ffd094"/>
+<g font-family="system-ui,sans-serif" fill="#fbf0ff"><text x="32" y="74" font-size="54" font-weight="750">Workbench</text>
+<rect x="34" y="91" width="244" height="4" rx="2" fill="url(#gold)"/>
+<text x="34" y="127" font-size="24" fill="#ddcce8">Two projects, with outputs you can reproduce.</text></g>
+<rect x="32" y="153" width="816" height="158" rx="16" fill="#0e121e" stroke="#8d65a2" stroke-width="2"/>
+<circle cx="55" cy="183" r="5" fill="#eb8eaa"/><circle cx="72" cy="183" r="5" fill="#ffd08c"/><circle cx="89" cy="183" r="5" fill="#a5e3cf"/>
+<g font-family="monospace"><text x="108" y="190" font-size="20" fill="#d2bde0">01 / CONTINUIDADE KIT</text><text x="52" y="233" font-size="24" fill="#f5e9fc">$ python3 continuidade.py check exemplo.json</text><text x="52" y="271" font-size="26" font-weight="700" fill="#9eeec4">OK: schema_version 1</text></g>
+<rect x="32" y="330" width="816" height="147" rx="16" fill="#231a29" stroke="#a67884" stroke-width="2"/>
+<g font-family="monospace"><text x="52" y="366" font-size="20" fill="#ffd193">02 / CLICAU CRM — FICTIONAL DEMO</text></g>
+<path d="M243 384v70m202-70v70m194-70v70" stroke="#684956" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" fill="#fff3ec" font-weight="750" font-size="42"><text x="57" y="421">5</text><text x="265" y="421">3</text><text x="467" y="421">1</text><text x="660" y="421">2</text></g>
+<g font-family="system-ui,sans-serif" fill="#e9c7cf" font-size="23"><text x="58" y="452">Leads</text><text x="266" y="452">Tasks</text><text x="468" y="452">Project</text><text x="661" y="452">Receivables</text></g>
+<g font-family="monospace"><text x="34" y="515" fill="#e7c9f3" font-size="21" font-weight="700">PUBLIC MAIN-BRANCH COMMITS</text><text x="846" y="515" text-anchor="end" fill="#bcaac7" font-size="18">04 DEC 2026</text>
+<text x="34" y="552" fill="#e7c9f3" font-size="20">Continuidade Kit</text><text x="34" y="583" fill="#ffd193" font-size="20">Clicau CRM</text><rect x="242" y="535" width="174" height="18" rx="6" fill="#ca9cf0"/><rect x="242" y="566" width="522" height="18" rx="6" fill="#ffc58a"/><text x="430" y="551" fill="#f5e9fc" font-size="20">3</text><text x="777" y="582" fill="#ffe8cb" font-size="20">9</text><text x="34" y="615" fill="#bcaac7" font-size="18">Dated snapshot, not a live metric.</text></g>
+</svg>
