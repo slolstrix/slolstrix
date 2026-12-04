@@ -1,41 +1,37 @@
-![Slols / @slolstrix. Open-source portfolio.](./profile-banner.svg)
-
-# Open-source tools for everyday work
-
-I build tools for two things: picking up software work without reconstructing an old conversation, and helping freelancers and small teams keep client work organized.
-
-[**Featured projects**](https://github.com/slolstrix#featured-projects) · [**Technology stack**](https://github.com/slolstrix#technology-stack) · [**All repositories ↗**](https://github.com/slolstrix?tab=repositories)
+<div align="center">
+  <img src="./slols-orbital-banner.svg" alt="Slols, open-source portfolio, @slolstrix" width="100%">
+  <h1>Build. Document. Pick up where you left off.</h1>
+  <p>Open-source developer tools and workflow software.</p>
+  <p><a href="https://github.com/slolstrix#featured-projects"><strong>Projects</strong></a> &nbsp;·&nbsp; <a href="https://github.com/slolstrix#tech-stack"><strong>Tech stack</strong></a> &nbsp;·&nbsp; <a href="https://github.com/slolstrix?tab=repositories"><strong>Repositories ↗</strong></a></p>
+</div>
 
 ---
+
+## About
+
+I build tools for the parts of work that are easy to lose track of: why a decision was made, what to do next, and what still needs checking. My projects focus on portable handoffs and simpler workflows for small teams.
 
 ## Featured projects
 
-### 01 / Continuidade Kit
+<p align="center">
+  <a href="https://github.com/slolstrix/continuidade-kit"><img src="./slols-continuidade-card.svg" width="48%" alt="Continuidade Kit, offline Python CLI"></a>
+  <a href="https://github.com/slolstrix/clicau-crm"><img src="./slols-clicau-card.svg" width="48%" alt="Clicau CRM, workspace for small teams"></a>
+</p>
 
-`Python` · `CLI` · `MIT`
+**Continuidade Kit** turns a validated JSON checkpoint into a Markdown handoff so you can resume a task without the original chat. It runs offline and has no external dependencies. [Run the pilot ↗](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
 
-**Resume a task without the original chat.** Validate a short JSON checkpoint and turn it into Markdown that carries the goal, decisions, and next steps to another machine or assistant. Runs offline with no external dependencies.
+**Clicau CRM** helps freelancers and small agencies manage contacts, proposals, projects, and payments due. The local demo uses fictional data. [Try the local demo ↗](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
 
-[**View source ↗**](https://github.com/slolstrix/continuidade-kit) · [**Run the pilot ↗**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
+## Tech stack
 
-### 02 / Clicau CRM
+<p align="center"><img src="./slols-stack.svg" width="100%" alt="Python, JavaScript, TypeScript, Node.js, SQLite, HTML and CSS"></p>
 
-`JavaScript` · `Node.js` · `SQLite` · `MIT`
-
-**Keep client work in one place.** A CRM for freelancers and small agencies to manage contacts, proposals, tasks, projects, and payments due. The local demo uses fictional data.
-
-[**View source ↗**](https://github.com/slolstrix/clicau-crm) · [**Try the local demo ↗**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
+**Also used:** Bootstrap and Drizzle ORM. The stack above reflects the work showcased here.
 
 ---
 
-## Technology stack
+## Explore & contribute
 
-**Languages**　`Python` `JavaScript` `TypeScript`  
-**Web**　`HTML` `CSS` `Bootstrap`  
-**Runtime & data**　`Node.js` `SQLite` `Drizzle ORM`
+Tried one of these tools? A short, reproducible example is the best way to tell me what worked or what still got in the way.
 
-## Feedback
-
-Tried one of these tools? Share what worked, what broke, or what you still had to do by hand. A short, reproducible example is ideal.
-
-[Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)
+[Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) &nbsp;·&nbsp; [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues) &nbsp;·&nbsp; [GitHub activity](https://github.com/slolstrix#js-contribution-activity)
