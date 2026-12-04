@@ -38,10 +38,16 @@
   <a href="https://github.com/slolstrix/clicau-crm"><img width="49%" src="./featured-clicau-crm-repository.svg" alt="Clicau CRM: View repository"></a>
 </div>
 
-<details>
-<summary><b>01 / Continuidade Kit: from JSON to a handoff</b></summary>
+<br>
 
-**Use it when** you need to resume work in a new session or pass a project to someone else without sharing the original conversation. It reads only the JSON file you choose and runs offline, with no third-party Python dependencies.
+<details>
+<summary><b>01 &nbsp;·&nbsp; Continuidade Kit</b> — from JSON to a handoff</summary>
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Command line](https://img.shields.io/badge/CLI-0e1220?style=flat-square&logo=gnometerminal&logoColor=8df6d6) ![Offline](https://img.shields.io/badge/offline-8df6d6?style=flat-square&logoColor=0a1020)
+
+> **Use it when** you need to resume work in a new session or pass a project to someone else without sharing the original conversation. It reads only the JSON file you choose and runs offline, with no third-party Python dependencies.
 
 **Input:** a checkpoint with the project goal, decisions, and next steps. **Output:** a portable Markdown brief. From the repository directory, try:
 
@@ -54,16 +60,24 @@ python3 continuidade.py render exemplo.json --lang en
 
 </details>
 
-<details>
-<summary><b>02 / Clicau CRM: from first contact to payment</b></summary>
+<br>
 
-**Use it when** client work is spread across notes and spreadsheets. Clicau brings contacts, proposals, project tasks, and receivables into one workspace.
+<details>
+<summary><b>02 &nbsp;·&nbsp; Clicau CRM</b> — from first contact to payment</summary>
+
+<br>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0a1020) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+> **Use it when** client work is spread across notes and spreadsheets. Clicau brings contacts, proposals, project tasks, and receivables into one workspace.
 
 **Try the demo locally:** follow the repository setup, then open `http://127.0.0.1:5199/studio?demo=1`. The guided tour uses fictional data, keeps demo storage separate, and supports a Portuguese or English interface.
 
 [Read the demo setup](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o) · [Browse the source](https://github.com/slolstrix/clicau-crm)
 
 </details>
+
+<br>
 
 ## Tooling badges
 
