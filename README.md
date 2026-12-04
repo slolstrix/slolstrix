@@ -1,45 +1,45 @@
-<div align="center">
-  <img src="./slols-orbital-banner.svg" alt="Slols, open-source portfolio, @slolstrix" width="100%">
-  <h1>Small tools. Better workflows.</h1>
-  <p><strong>Open-source software for developers, freelancers, and small teams.</strong></p>
-  <p><a href="https://github.com/slolstrix#selected-work"><kbd>01 · Projects</kbd></a> &nbsp; <a href="https://github.com/slolstrix#workbench"><kbd>02 · Workbench</kbd></a> &nbsp; <a href="https://github.com/slolstrix#tech-stack"><kbd>03 · Stack</kbd></a></p>
-</div>
+![Field Notes by Slols. A stippled workstation on warm paper, with charcoal ink and vermilion accents.](./field-notes-cover.svg)
 
-## Selected work
+# A notebook for software that gets used.
 
-<p align="center">
-  <a href="https://github.com/slolstrix/continuidade-kit"><img src="./slols-continuidade-card.svg" width="48%" alt="Continuidade Kit, offline Python CLI"></a>
-  <a href="https://github.com/slolstrix/clicau-crm"><img src="./slols-clicau-card.svg" width="48%" alt="Clicau CRM, workspace for small teams"></a>
-</p>
+I'm Slols. I build open-source tools for handing off software work and keeping client projects organized.
 
-**01 / Continuidade Kit** — Pick up a task on another machine without rebuilding the context. The offline Python CLI turns a validated JSON checkpoint into a Markdown brief. [**Run the pilot ↗**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
+[**01 / Tools**](https://github.com/slolstrix#01--tools-of-the-trade) &nbsp;·&nbsp; [**02 / Case studies**](https://github.com/slolstrix#02--case-studies) &nbsp;·&nbsp; [**03 / Activity**](https://github.com/slolstrix#03--activity)
 
-**02 / Clicau CRM** — Track contacts, proposals, project tasks, and payments due in one place. The local demo uses fictional records. [**Open the demo instructions ↗**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
+---
 
-## Workbench
+## 01 / Tools of the trade
 
-<img src="./slols-workbench.svg" width="100%" alt="Workbench: verified Python CLI result, fictional CRM demo with five leads, three tasks, one project and two receivables, and a December 4, 2026 snapshot of public commits: three for Continuidade Kit and nine for Clicau CRM.">
+![Language index: Python, JavaScript, and TypeScript.](./field-notes-languages.svg)
 
-<sub>The terminal shows real CLI output. CRM figures come from the fictional demo seed. Commit counts are a dated snapshot, not live usage or adoption metrics.</sub>
+- **CLI and validation:** Python
+- **Interfaces and web apps:** JavaScript, TypeScript, HTML, CSS, Bootstrap
+- **Runtime and persistence:** Node.js, SQLite, Drizzle ORM
 
-<details>
-<summary><strong>Reproduce the project demos</strong></summary>
+## 02 / Case studies
 
-- **Continuidade Kit:** From the repository folder, run <code>python3 continuidade.py check exemplo.json</code>, then <code>python3 continuidade.py render exemplo.json --lang en</code>. See the [pilot guide](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md) for Windows and for handing off your own sample task.
-- **Clicau CRM:** Follow the [local setup](https://github.com/slolstrix/clicau-crm#como-rodar-localmente), then open <code>/studio?demo=1</code>. The demo has no real client records.
+![Two technical illustrations: a document handoff for Continuidade Kit, and a client-work board for Clicau CRM.](./field-notes-plates.svg)
 
-</details>
+### 01. Continuidade Kit
 
-[**Live GitHub activity ↗**](https://github.com/slolstrix#js-contribution-activity) &nbsp;·&nbsp; [**All repositories ↗**](https://github.com/slolstrix?tab=repositories)
+**Problem.** A chat history is a poor handoff document. The next person needs the decisions and next steps, not the whole transcript.
 
-## Tech stack
+**Build.** An offline Python CLI validates a JSON checkpoint and renders a Markdown handoff. No external dependencies, account, or access to the original chat are required.
 
-<p align="center"><img src="./slols-stack.svg" width="100%" alt="Python, JavaScript, TypeScript, Node.js, SQLite, HTML and CSS"></p>
+[**Repository ↗**](https://github.com/slolstrix/continuidade-kit) &nbsp;·&nbsp; [**Run the pilot ↗**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
 
-**Also used:** Bootstrap and Drizzle ORM.
+### 02. Clicau CRM
 
-## What I care about
+**Problem.** Contacts, proposals, tasks, and payments often end up in separate places when a small team manages client work.
 
-Software should be easy to pick up again. I care about readable handoffs, local demos, and documentation that lets someone reproduce the result without guessing.
+**Build.** An open-source workspace built with JavaScript, Node.js, and SQLite. The local demo lets you explore the workflow with fictional records.
 
-[**Give feedback on Continuidade Kit ↗**](https://github.com/slolstrix/continuidade-kit/issues) &nbsp;·&nbsp; [**Give feedback on Clicau CRM ↗**](https://github.com/slolstrix/clicau-crm/issues)
+[**Repository ↗**](https://github.com/slolstrix/clicau-crm) &nbsp;·&nbsp; [**Local demo ↗**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
+
+---
+
+## 03 / Activity
+
+[**Contribution history ↗**](https://github.com/slolstrix#js-contribution-activity) &nbsp;·&nbsp; [**Public repositories ↗**](https://github.com/slolstrix?tab=repositories)
+
+Feedback is welcome in the [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) or [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues). A small reproducible example helps more than a long log.
