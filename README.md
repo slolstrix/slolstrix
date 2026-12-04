@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="./signal-handoff.png" width="100%" alt="A cyan fiber-optic ribbon entering a machined graphite connector.">
-  <h1>Developer tools. Workflow software.</h1>
-  <p>I build open-source command-line tools and web apps that make it easier to carry work forward.</p>
-  <p><a href="https://github.com/slolstrix#tech-stack"><kbd>STACK</kbd></a> &nbsp; <a href="https://github.com/slolstrix#featured-projects"><kbd>PROJECTS</kbd></a> &nbsp; <a href="https://github.com/slolstrix#public-activity"><kbd>ACTIVITY</kbd></a></p>
+  <img src="./workbench-hero.svg" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard.">
+  <h1>Open-source tools for everyday work</h1>
+  <p>I build command-line tools and web apps for project handoffs and client work.</p>
+  <p><a href="https://github.com/slolstrix#tech-stack"><kbd>STACK</kbd></a> &nbsp; <a href="https://github.com/slolstrix#featured-projects"><kbd>PROJECTS</kbd></a> &nbsp; <a href="https://github.com/slolstrix#github-analytics"><kbd>ANALYTICS</kbd></a></p>
 </div>
 
 ## Tech stack
@@ -18,24 +18,32 @@
 
 ## Featured projects
 
-<img src="./console-modules.svg" width="100%" alt="Continuidade Kit: terminal validation result. Clicau CRM: leads to projects to payments workflow diagram.">
-
 ### 01 / Continuidade Kit
 
-**Portable project handoffs.** A dependency-free Python CLI validates a JSON checkpoint and renders Markdown with the goal, decisions, and next steps. It runs offline without reading the original conversation.
+<a href="https://github.com/slolstrix/continuidade-kit"><img src="./workbench-cli.svg" width="100%" alt="Continuidade Kit workflow: checkpoint.json becomes a Markdown handoff with goals, decisions, and next steps."></a>
 
-[**Source ↗**](https://github.com/slolstrix/continuidade-kit) &nbsp;·&nbsp; [**Run the pilot ↗**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
+**Pick up a project without replaying its history.** An offline Python CLI validates a JSON checkpoint and turns it into a Markdown handoff. No dependencies or access to the original conversation required.
+
+[**Browse the source**](https://github.com/slolstrix/continuidade-kit) · [**Run the pilot**](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
 
 ### 02 / Clicau CRM
 
-**Client work in one place.** An open-source CRM for freelancers and small agencies, covering contacts, proposals, project tasks, and receivables. The local demo uses fictional data.
+<a href="https://github.com/slolstrix/clicau-crm"><img src="./workbench-crm.svg" width="100%" alt="Illustrated Clicau CRM workflow with fictional data: a client record, a website project, and an invoice."></a>
 
-[**Source ↗**](https://github.com/slolstrix/clicau-crm) &nbsp;·&nbsp; [**Try the local demo ↗**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
+**Track client work from first contact to payment.** An open-source CRM for freelancers and small agencies, with contacts, proposals, project tasks, and receivables. The local demo uses fictional data.
 
-## Public activity
+[**Browse the source**](https://github.com/slolstrix/clicau-crm) · [**Try the local demo**](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o)
 
-[**GitHub contributions ↗**](https://github.com/slolstrix#js-contribution-activity) &nbsp;·&nbsp; [**Public repositories ↗**](https://github.com/slolstrix?tab=repositories)
+## Tooling badges
+
+<img src="./workbench-badges.svg" width="100%" alt="Python, JavaScript, TypeScript, Node.js, HTML5, CSS3, Bootstrap, SQLite, and Drizzle ORM.">
+
+## GitHub analytics
+
+<img src="./workbench-analytics.svg" width="100%" alt="GitHub snapshot for December 1–4, 2026: 9 Clicau CRM commits and 3 Continuidade Kit commits, for a total of 12 across the two featured repositories.">
+
+Snapshot of the two featured repositories, not an account-wide total. [**Live contribution graph**](https://github.com/slolstrix#js-contribution-activity-description) · [**Browse repositories**](https://github.com/slolstrix?tab=repositories)
 
 Feedback: [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)
 
-<sub>Technology icons: <a href="https://github.com/devicons/devicon">Devicon</a>. Console artwork created for this profile.</sub>
+<sub>Technology icons by <a href="https://github.com/devicons/devicon">Devicon</a>. Workbench illustrations drawn for this profile.</sub>
