@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./console-core.svg" width="100%" alt="Slols Developer Console: an isometric processor on a dark circuit board with cyan traces.">
+  <img src="./signal-handoff.png" width="100%" alt="A cyan fiber-optic ribbon entering a machined graphite connector.">
   <h1>Developer tools. Workflow software.</h1>
   <p>I build open-source command-line tools and web apps that make it easier to carry work forward.</p>
   <p><a href="https://github.com/slolstrix#tech-stack"><kbd>STACK</kbd></a> &nbsp; <a href="https://github.com/slolstrix#featured-projects"><kbd>PROJECTS</kbd></a> &nbsp; <a href="https://github.com/slolstrix#public-activity"><kbd>ACTIVITY</kbd></a></p>
