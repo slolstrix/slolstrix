@@ -1,107 +1,206 @@
 <div align="center">
-  <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero.svg" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard."></a>
-  <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero-light.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero-light.svg" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard."></a>
-  <h1>Open-source tools for everyday work</h1>
-  <p>I build command-line tools and web apps for project handoffs and client work.</p>
-  <p><a href="https://github.com/slolstrix#tech-stack"><kbd>STACK</kbd></a> &nbsp; <a href="https://github.com/slolstrix#featured-projects"><kbd>PROJECTS</kbd></a> &nbsp; <a href="https://github.com/slolstrix#github-analytics"><kbd>ANALYTICS</kbd></a></p>
+
+<img src="assets/logo-horizontal.svg" width="240" alt="Clicau">
+
+# Clicau CRM
+
+**O CRM open source para quem vende landing pages — do primeiro contato ao pagamento.**
+
+[![CI](https://github.com/slolstrix/clicau-crm/actions/workflows/ci.yml/badge.svg)](https://github.com/slolstrix/clicau-crm/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/slolstrix/clicau-crm)](https://github.com/slolstrix/clicau-crm/releases/tag/v1.0.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2849F0.svg)](https://github.com/slolstrix/clicau-crm/blob/main/LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js-24%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-DFFF8A)](https://github.com/slolstrix/clicau-crm/blob/main/CONTRIBUTING.md)
+[![GitHub Repo stars](https://img.shields.io/github/stars/slolstrix/clicau-crm?style=social)](https://github.com/slolstrix/clicau-crm/stargazers)
+
+[⚡ Início rápido](#-início-rápido) •
+[🎬 Demonstração](#-demonstração) •
+[🔎 Como funciona](#-como-funciona) •
+[✨ Recursos](#-o-que-o-clicau-crm-faz-por-você) •
+[🤝 Contribuindo](#-contribuindo)
+
 </div>
 
-## Tech stack
+> **English summary:** Clicau CRM is an open-source CRM for freelancers and
+> small agencies selling landing pages: prospecting, contacts, tasks, projects,
+> proposals, receivables and draft campaigns. It ships with a demo mode using
+> **fictional seed data only** — no real client data is included in this
+> repository. WhatsApp sending is blocked by design (drafts only; the API
+> answers HTTP 423). License: MIT.
 
-<div align="center">
-  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Python"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js"></p>
-  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="42" height="42" alt="Bootstrap"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite"></p>
-</div>
+---
 
-**Languages:** Python, JavaScript, TypeScript.  
-**Web:** HTML, CSS, Bootstrap.  
-**Runtime & data:** Node.js, SQLite, Drizzle ORM.
+## 💡 O que o Clicau CRM faz por você
 
-### Additional tools
+Você vende landing pages e organiza tudo na cabeça, na planilha ou no
+WhatsApp. O Clicau CRM junta tudo em um só lugar — **prospecção, funil,
+tarefas, projetos, propostas e recebimentos** — numa interface simples, feita
+para quem não é da área de tecnologia.
 
-<div align="center">
-  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" width="30" height="30" alt="PowerShell"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="30" height="30" alt="Linux"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="30" height="30" alt="Git"> &nbsp; <img src="https://cdn.simpleicons.org/github/9CAAC0" width="30" height="30" alt="GitHub"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="30" height="30" alt="VS Code"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original.svg" width="30" height="30" alt="npm"></p>
-  <p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="30" height="30" alt="Docker"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="30" height="30" alt="Postman"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30" height="30" alt="React"> &nbsp; <img src="https://cdn.simpleicons.org/nextdotjs/9CAAC0" width="30" height="30" alt="Next.js"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="30" height="30" alt="Vite"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="30" height="30" alt="Tailwind CSS"></p>
-  <p><img src="https://cdn.simpleicons.org/express/9CAAC0" width="30" height="30" alt="Express"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="PostgreSQL"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="30" height="30" alt="MySQL"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" width="30" height="30" alt="Playwright"> &nbsp; <img src="https://cdn.simpleicons.org/vercel/9CAAC0" width="30" height="30" alt="Vercel"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" width="30" height="30" alt="Cloudflare"></p>
-</div>
+| Recurso | O que resolve |
+|---|---|
+| 🔎 **Buscar empresas** | Encontra empresas reais sem site próprio, em dados abertos (Overture Maps + IBGE) — ou seja, quem pode precisar de uma landing page |
+| 📇 **Contatos e funil** | Cada empresa vira um contato com etapa, necessidade, valor esperado e próxima ação |
+| ✅ **Tarefas e agenda** | Nada se perde: próximas ações e compromissos em um só lugar |
+| 📁 **Projetos e propostas** | Acompanha o trabalho do primeiro contato à entrega |
+| 💰 **Contas a receber** | Sabe o que já entrou e o que ainda falta receber |
+| ✉️ **Campanhas em rascunho** | Prepara mensagens para revisar e enviar quando quiser — sem envio automático |
+| 🌐 **PT / EN** | Interface em português e inglês (seletor em Ajustes) |
 
-**Shell & OS:** PowerShell, Windows Terminal, Linux.  
-**Development workflow:** Git, GitHub, VS Code, npm, Docker.  
-**Frontend:** React, Next.js, Vite, Tailwind CSS.  
-**Backend & APIs:** Express, REST APIs, Postman.  
-**Databases:** SQL, PostgreSQL, MySQL.  
-**Testing & deployment:** Playwright, Vercel, Cloudflare.
+---
 
-## Featured projects
+## 🖼️ Veja como fica
 
-<div align="center">
-  <a href="https://github.com/slolstrix/continuidade-kit#gh-dark-mode-only"><img width="49%" src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/featured-continuidade-kit-repository.svg" alt="Continuidade Kit: View repository"></a>
-  <a href="https://github.com/slolstrix/continuidade-kit#gh-light-mode-only"><img width="49%" src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/featured-continuidade-kit-repository-light.svg" alt="Continuidade Kit: View repository"></a>
-  <a href="https://github.com/slolstrix/clicau-crm#gh-dark-mode-only"><img width="49%" src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/featured-clicau-crm-repository.svg" alt="Clicau CRM: View repository"></a>
-  <a href="https://github.com/slolstrix/clicau-crm#gh-light-mode-only"><img width="49%" src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/featured-clicau-crm-repository-light.svg" alt="Clicau CRM: View repository"></a>
-</div>
+![Contatos e funil — demonstração com dados fictícios](docs/screenshots/studio-funil.png)
 
-<br>
+*O funil do Studio, com dados fictícios de demonstração.*
 
-<details>
-<summary><b>01 &nbsp;·&nbsp; Continuidade Kit</b> — from JSON to a handoff</summary>
+![Buscar empresas — salões e barbearias em Campinas/SP, dados do Overture Maps](docs/screenshots/studio-busca-resultados.png)
 
-<br>
+*A busca acima é real: **160 salões e barbearias em Campinas/SP**, do Overture
+Maps (edição 2026-11-18.0), com **144 sem site cadastrado** — 144 possíveis
+clientes de landing page.*
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Command line](https://img.shields.io/badge/CLI-0e1220?style=flat-square&logo=gnometerminal&logoColor=8df6d6) ![Offline](https://img.shields.io/badge/offline-8df6d6?style=flat-square&logoColor=0a1020)
+---
 
-> **Use it when** you need to resume work in a new session or pass a project to someone else without sharing the original conversation. It reads only the JSON file you choose and runs offline, with no third-party Python dependencies.
+## 🔎 Como funciona
 
-**Input:** a checkpoint with the project goal, decisions, and next steps. **Output:** a portable Markdown brief. From the repository directory, try:
+1. **Buscar empresas** — escolha um nicho (salões, restaurantes, oficinas…) e
+   uma cidade brasileira. O CRM consulta empresas reais em dados abertos
+   ([Overture Maps Places](https://overturemaps.org) + IBGE) e mostra quem
+   ainda não tem site próprio.
+2. **Salvar no funil** — as empresas viram contatos no funil, com etapa,
+   necessidade, valor esperado e próxima ação.
+3. **Abordar sem enviar nada sozinho** — o CRM prepara rascunhos de mensagem
+   para você revisar e enviar quando quiser. O envio automático pelo WhatsApp
+   é **bloqueado por design** (ver abaixo).
+4. **Acompanhar** — projetos, propostas, recebimentos e agenda em um só lugar.
 
-```sh
-python3 continuidade.py check exemplo.json
-python3 continuidade.py render exemplo.json --lang en
+A busca por empresas vive no pacote reutilizável
+[`overture-br`](packages/overture-br/) (Overture Maps + IBGE), que pode ser
+usado em qualquer projeto Node — ver
+[`packages/overture-br/README.md`](packages/overture-br/README.md).
+
+---
+
+## ⚡ Início rápido
+
+Pré-requisitos: **Node.js 24+**.
+
+```bash
+git clone https://github.com/slolstrix/clicau-crm.git
+cd clicau-crm
+npm ci
+npm run data     # baixa o catálogo de municípios do IBGE (5.570 cidades)
+npm run build
+npm test
+npm start
 ```
 
-[Open the sample checkpoint](https://github.com/slolstrix/continuidade-kit/blob/main/exemplo.json) · [Read the pilot walkthrough](https://github.com/slolstrix/continuidade-kit/blob/main/PILOTO.md)
+Depois abra **http://127.0.0.1:5199/studio** — a prévia local só aceita
+`localhost`/`127.0.0.1` e usa SQLite em `.local/crm.sqlite` (ignorado pelo Git).
 
-</details>
+Para experimentar sem instalar nada além do Node, pule o `npm run data`:
+sem o catálogo, a busca por cidade fica vazia até o dataset ser regenerado.
 
-<br>
+> 🎬 **Quer só ver funcionando?** Abra direto a demonstração:
+> **http://127.0.0.1:5199/studio?demo=1**
 
-<details>
-<summary><b>02 &nbsp;·&nbsp; Clicau CRM</b> — from first contact to payment</summary>
+| Comando | O que faz |
+|---|---|
+| `npm ci` | Instala as dependências |
+| `npm run data` | Baixa/regenera os dados públicos (municípios IBGE) |
+| `npm run build` | Gera o Worker e o `dist/` |
+| `npm test` | Roda os 43 testes (`node --test`) |
+| `npm start` | Sobe a prévia local na porta 5199 |
+| `npm run overture` | Regenera o manifesto do Overture Maps |
 
-<br>
+---
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0a1020) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+## 🎬 Demonstração
 
-> **Use it when** client work is spread across notes and spreadsheets. Clicau brings contacts, proposals, project tasks, and receivables into one workspace.
+Abra `/studio?demo=1` na prévia local. A demonstração usa **apenas dados
+fictícios** (empresas, pessoas e valores marcados como `[DEMO]` em
+`src/crm-demo.js`) e armazenamento separado no navegador. **Nenhum dado real
+de cliente está incluído neste repositório.**
 
-**Try the demo locally:** follow the repository setup, then open `http://127.0.0.1:5199/studio?demo=1`. The guided tour uses fictional data, keeps demo storage separate, and supports a Portuguese or English interface.
+A demo cobre **5 nichos em 5 cidades** e inclui um **tour guiado de 3 passos**
+na primeira abertura. O Studio tem seletor de idioma (PT/EN) em Ajustes — os
+textos da interface estão em `src/i18n.js`.
 
-[Read the demo setup](https://github.com/slolstrix/clicau-crm#demonstra%C3%A7%C3%A3o) · [Browse the source](https://github.com/slolstrix/clicau-crm)
+---
 
-</details>
+## 💬 WhatsApp: envio bloqueado por decisão de produto
 
-<br>
+O envio de mensagens pelo WhatsApp é **bloqueado por design**: só a preparação
+de rascunhos é permitida. O endpoint `/api/whatsapp/*` responde HTTP 423
+(`OWNER_DELIVERY_LOCK`) e não existe transporte de envio conectado. Nenhuma
+configuração, backup ou variável de ambiente libera o bloqueio. Uma futura
+entrega automática exigiria transporte oficial, credenciais protegidas, modelo
+aprovado e autorização expressa — nada disso existe nesta versão.
 
-## Tooling badges
+---
 
-<a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, and Cloudflare."></a>
-<a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog-light.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog-light.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, and Cloudflare."></a>
+## 🔒 Dados e privacidade
 
-## GitHub analytics
+- Este repositório **não contém dados reais**: sem lista de prospecção, sem
+  contatos reais, sem propostas, recebimentos ou conversas de clientes.
+- O número de WhatsApp que aparece no código é um placeholder
+  (`+55 19 90000-0000` / `wa.me/5519900000000`). Substitua pelo seu número
+  público ao implantar, ou deixe em branco.
+- A busca por empresas usa fontes públicas (Overture Maps Places e IBGE).
+  O catálogo de municípios (`data/cities.json`, 5.570 municípios do IBGE)
+  e a geometria de Campinas estão incluídos e são regeneráveis com
+  `npm run data` — ver `DATA_SOURCES.md`. O manifesto do Overture
+  (`packages/overture-br/data/overture-files.json`) está fixado na edição
+  **2026-11-18.0** (16 arquivos Parquet) e é regenerável com
+  `npm run overture`, conforme `docs/SEARCH_FIX.md`.
 
-<div align="center">
-  <a href="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3#gh-dark-mode-only"><img width="98%" alt="Profile overview and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3"></a>
-  <a href="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=default&amp;utcOffset=-3#gh-light-mode-only"><img width="98%" alt="Profile overview and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=default&amp;utcOffset=-3"></a>
-  <br>
-  <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-repository.svg#gh-dark-mode-only"><img width="49%" alt="Top languages by repository: JavaScript, TypeScript, PowerShell, and Python." src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-repository.svg"></a>
-  <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-repository-light.svg#gh-light-mode-only"><img width="49%" alt="Top languages by repository: JavaScript, TypeScript, PowerShell, and Python." src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-repository-light.svg"></a>
-  <a href="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3#gh-dark-mode-only"><img width="49%" alt="Commits by hour in Brasília time (UTC−3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3"></a>
-  <a href="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=default&amp;utcOffset=-3#gh-light-mode-only"><img width="49%" alt="Commits by hour in Brasília time (UTC−3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=default&amp;utcOffset=-3"></a>
-  <br>
-  <a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3#gh-dark-mode-only"><img width="49%" alt="GitHub stats: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3"></a>
-  <a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=default&amp;utcOffset=-3#gh-light-mode-only"><img width="49%" alt="GitHub stats: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=default&amp;utcOffset=-3"></a>
-  <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-commit.svg#gh-dark-mode-only"><img width="49%" alt="Top languages by commit: TypeScript, JavaScript, Python, and PowerShell. Default-branch commit totals grouped by each repository’s main language." src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-commit.svg"></a>
-  <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-commit-light.svg#gh-light-mode-only"><img width="49%" alt="Top languages by commit: TypeScript, JavaScript, Python, and PowerShell. Default-branch commit totals grouped by each repository’s main language." src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-commit-light.svg"></a>
-</div>
+---
 
-Feedback: [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)
+## 🗂️ Estrutura
+
+| Pasta / arquivo | O que é |
+|---|---|
+| `src/` | Site público, CRM (`studio.*`), módulos `crm-*.js`, `runtime.mjs` (Worker) e `whatsapp-api.mjs` (bloqueio de envio) |
+| `packages/overture-br/` | Biblioteca reutilizável de busca por empresas (Overture Maps + IBGE), com testes próprios. O Worker importa a busca dela |
+| `scripts/` | `build.mjs` (gera `worker/index.js` e `dist/`), `serve.mjs` (prévia local) e `local-db.mjs` (adaptador SQLite local) |
+| `db/schema.ts` + `drizzle/` | Schema Drizzle/SQLite (tabela `crm_workspaces`) |
+| `tests/` | Testes com `node --test` (ver limitações abaixo) |
+| `docs/` | Revisão funcional/visual, ferramentas de design, correção da busca e capturas de tela da demonstração (`docs/screenshots/`) |
+
+---
+
+## ✅ Testes
+
+`npm test` roda todos os testes com `node --test` (**43 testes: 35 do CRM e 8
+do pacote `overture-br`**). A suíte inclui o bloqueio da API de WhatsApp
+(HTTP 423, sem chamadas de rede), os cálculos do CRM, as campanhas em
+rascunho e a busca por cidade com dados públicos (`tests/search.test.mjs`,
+com fixture fictícia em `data/bbox-search-test.json`). Para regenerar os
+datasets públicos antes de rodar os testes em uma cópia nova: `npm run data`.
+
+---
+
+## 📈 Status
+
+**v1.0.0**, publicada em 2026-12-04. Projeto novo, com **1 estrela** e **0
+contribuidores externos** até aqui — procurando as primeiras pessoas para
+testar e contribuir. As **5 primeiras *good-first-issues* já foram fechadas**,
+incluindo a aplicação da marca real da Clicau. Issues e PRs são bem-vindos.
+
+---
+
+## 🤝 Contribuindo
+
+Veja [`CONTRIBUTING.md`](CONTRIBUTING.md). Issues e PRs são bem-vindos — nunca
+inclua dados reais de clientes, números de telefone, e-mails ou credenciais
+em issues, PRs ou commits. Leia [`SECURITY.md`](SECURITY.md) antes de reportar
+uma vulnerabilidade.
+
+---
+
+## 📄 Licença
+
+MIT — ver [`LICENSE`](LICENSE). Copyright (c) 2026 Cauã / slolstrix.
