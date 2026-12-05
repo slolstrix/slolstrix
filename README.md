@@ -2,7 +2,7 @@
   <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero.svg" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard."></a>
   <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero-light.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/workbench-hero-light.svg" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard."></a>
   <h1>Open-source tools for everyday work</h1>
-  <p>I build command-line tools and web apps for project handoffs and client work.</p>
+  <p>I build command-line tools, web apps, and libraries for project handoffs, client work, and open data.</p>
   <p><a href="https://github.com/slolstrix#tech-stack"><kbd>STACK</kbd></a> &nbsp; <a href="https://github.com/slolstrix#featured-projects"><kbd>PROJECTS</kbd></a> &nbsp; <a href="https://github.com/slolstrix#github-analytics"><kbd>ANALYTICS</kbd></a></p>
 </div>
 
@@ -82,6 +82,10 @@ python3 continuidade.py render exemplo.json --lang en
 
 <br>
 
+### overture-br
+
+Node.js library for finding businesses by category inside Brazilian municipalities. It combines municipal boundaries from IBGE with Overture Maps Places and reads the source Parquet files in byte ranges. The library grew out of Clicau CRM, and the standalone repository includes a runnable example for Campinas. [Browse overture-br](https://github.com/slolstrix/overture-br)
+
 ## Tooling badges
 
 <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, and Cloudflare."></a>
@@ -104,4 +108,4 @@ python3 continuidade.py render exemplo.json --lang en
   <a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-commit-light.svg#gh-light-mode-only"><img width="49%" alt="Top languages by commit: TypeScript, JavaScript, Python, and PowerShell. Default-branch commit totals grouped by each repository’s main language." src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/analytics-languages-by-commit-light.svg"></a>
 </div>
 
-Feedback: [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)
+Feedback is welcome on GitHub. [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues) · [overture-br issues](https://github.com/slolstrix/overture-br/issues)
