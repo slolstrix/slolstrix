@@ -30,7 +30,7 @@
 **Frontend:** React, Next.js, Vite, Tailwind CSS.  
 **Backend & APIs:** Express, REST APIs, Postman.  
 **Databases:** SQL, PostgreSQL, MySQL.  
-**Testing & deployment:** Playwright, Vercel, Cloudflare.
+**Testing & deployment:** Playwright, Vercel, Cloudflare, GitHub Actions.
 
 ## Featured projects
 
@@ -84,12 +84,12 @@ python3 continuidade.py render exemplo.json --lang en
 
 ### overture-br
 
-Node.js library for finding businesses by category inside Brazilian municipalities. It combines municipal boundaries from IBGE with Overture Maps Places and reads the source Parquet files in byte ranges. The library grew out of Clicau CRM, and the standalone repository includes a runnable example for Campinas. [Browse overture-br](https://github.com/slolstrix/overture-br)
+Node.js library for finding businesses by category inside Brazilian municipalities. It combines IBGE municipal boundaries in GeoJSON with Overture Maps Places and reads the source data as Apache Parquet files in byte ranges. The library grew out of Clicau CRM, and the standalone repository includes a runnable example for Campinas. [Browse overture-br](https://github.com/slolstrix/overture-br)
 
 ## Tooling badges
 
-<a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, Cloudflare, ChatGPT, Claude, Gemini, Grok, Hermes, Muse, Obsidian, Codex, Claude Code, and Google Antigravity."></a>
-<a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog-light.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog-light.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, Cloudflare, ChatGPT, Claude, Gemini, Grok, Hermes, Muse, Obsidian, Codex, Claude Code, and Google Antigravity."></a>
+<a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, Cloudflare, GitHub Actions, ChatGPT, Claude, Gemini, Grok, Hermes, Muse, Obsidian, Codex, Claude Code, and Google Antigravity."></a>
+<a href="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog-light.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/slolstrix/slolstrix/main/tooling-badges-catalog-light.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, Cloudflare, GitHub Actions, ChatGPT, Claude, Gemini, Grok, Hermes, Muse, Obsidian, Codex, Claude Code, and Google Antigravity."></a>
 
 ## GitHub analytics
 
