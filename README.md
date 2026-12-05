@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="./workbench-hero.svg" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard.">
+  <img src="./workbench-hero.svg#gh-dark-mode-only" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard.">
+  <img src="./workbench-hero-light.svg#gh-light-mode-only" width="100%" alt="SLOLS Developer Workbench: a desktop computer running Git in a terminal above a mechanical keyboard.">
   <h1>Open-source tools for everyday work</h1>
   <p>I build command-line tools and web apps for project handoffs and client work.</p>
   <p><a href="https://github.com/slolstrix#tech-stack"><kbd>STACK</kbd></a> &nbsp; <a href="https://github.com/slolstrix#featured-projects"><kbd>PROJECTS</kbd></a> &nbsp; <a href="https://github.com/slolstrix#github-analytics"><kbd>ANALYTICS</kbd></a></p>
@@ -34,8 +35,8 @@
 ## Featured projects
 
 <div align="center">
-  <a href="https://github.com/slolstrix/continuidade-kit"><img width="49%" src="./featured-continuidade-kit-repository.svg" alt="Continuidade Kit: View repository"></a>
-  <a href="https://github.com/slolstrix/clicau-crm"><img width="49%" src="./featured-clicau-crm-repository.svg" alt="Clicau CRM: View repository"></a>
+  <a href="https://github.com/slolstrix/continuidade-kit"><img width="49%" src="./featured-continuidade-kit-repository.svg#gh-dark-mode-only" alt="Continuidade Kit: View repository"><img width="49%" src="./featured-continuidade-kit-repository-light.svg#gh-light-mode-only" alt="Continuidade Kit: View repository"></a>
+  <a href="https://github.com/slolstrix/clicau-crm"><img width="49%" src="./featured-clicau-crm-repository.svg#gh-dark-mode-only" alt="Clicau CRM: View repository"><img width="49%" src="./featured-clicau-crm-repository-light.svg#gh-light-mode-only" alt="Clicau CRM: View repository"></a>
 </div>
 
 <br>
@@ -81,18 +82,24 @@ python3 continuidade.py render exemplo.json --lang en
 
 ## Tooling badges
 
-<img src="./tooling-badges-catalog.svg" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, and Cloudflare.">
+<img src="./tooling-badges-catalog.svg#gh-dark-mode-only" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, and Cloudflare.">
+<img src="./tooling-badges-catalog-light.svg#gh-light-mode-only" width="100%" alt="Tooling badges: Python, JavaScript, TypeScript, PowerShell, SQL, HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS, Node.js, Express, REST APIs, Postman, SQLite, Drizzle ORM, PostgreSQL, MySQL, Linux, Windows Terminal, Git, GitHub, VS Code, npm, Docker, Playwright, Vercel, and Cloudflare.">
 
 ## GitHub analytics
 
 <div align="center">
-  <img width="98%" alt="Profile overview and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+  <img width="98%" alt="Profile overview and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3#gh-dark-mode-only">
+  <img width="98%" alt="Profile overview and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=slolstrix&amp;theme=default&amp;utcOffset=-3#gh-light-mode-only">
   <br>
-  <img width="49%" alt="Top languages by repository: JavaScript, TypeScript, PowerShell, and Python." src="./analytics-languages-by-repository.svg">
-  <img width="49%" alt="Commits by hour in Brasília time (UTC−3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
+  <img width="49%" alt="Top languages by repository: JavaScript, TypeScript, PowerShell, and Python." src="./analytics-languages-by-repository.svg#gh-dark-mode-only">
+  <img width="49%" alt="Top languages by repository: JavaScript, TypeScript, PowerShell, and Python." src="./analytics-languages-by-repository-light.svg#gh-light-mode-only">
+  <img width="49%" alt="Commits by hour in Brasília time (UTC−3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3#gh-dark-mode-only">
+  <img width="49%" alt="Commits by hour in Brasília time (UTC−3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=slolstrix&amp;theme=default&amp;utcOffset=-3#gh-light-mode-only">
   <br>
-  <img width="49%" alt="GitHub stats: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3">
-  <img width="49%" alt="Top languages by commit: TypeScript, JavaScript, Python, and PowerShell. Default-branch commit totals grouped by each repository’s main language." src="./analytics-languages-by-commit.svg">
+  <img width="49%" alt="GitHub stats: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=tokyonight&amp;utcOffset=-3#gh-dark-mode-only">
+  <img width="49%" alt="GitHub stats: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slolstrix&amp;theme=default&amp;utcOffset=-3#gh-light-mode-only">
+  <img width="49%" alt="Top languages by commit: TypeScript, JavaScript, Python, and PowerShell. Default-branch commit totals grouped by each repository’s main language." src="./analytics-languages-by-commit.svg#gh-dark-mode-only">
+  <img width="49%" alt="Top languages by commit: TypeScript, JavaScript, Python, and PowerShell. Default-branch commit totals grouped by each repository’s main language." src="./analytics-languages-by-commit-light.svg#gh-light-mode-only">
 </div>
 
 Feedback: [Continuidade Kit issues](https://github.com/slolstrix/continuidade-kit/issues) · [Clicau CRM issues](https://github.com/slolstrix/clicau-crm/issues)

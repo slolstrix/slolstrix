@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="306" viewBox="0 0 780 306" role="img" aria-labelledby="title desc">
+<title id="title">Tooling badges</title>
+<desc id="desc">CODE: Python, JavaScript, TypeScript, PowerShell, SQL; FRONTEND: HTML5, CSS3, Bootstrap, React, Next.js, Vite, Tailwind CSS; BACKEND / API: Node.js, Express, REST APIs, Postman; DATA: SQLite, Drizzle ORM, PostgreSQL, MySQL; DEV WORKFLOW: Linux, Windows Terminal, Git, GitHub, VS Code, npm; TEST / DEPLOY: Docker, Playwright, Vercel, Cloudflare</desc>
+<rect x="1" y="1" width="778" height="304" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<g font-family="monospace">
+<rect x="17" y="24" width="4" height="19" rx="2" fill="#0969da"/>
+<text x="29" y="39" font-size="14" font-weight="700" fill="#0969da">CODE</text>
+<rect x="154.0" y="19" width="74.2" height="29" rx="5" fill="#0969da"/>
+<text x="163" y="39" font-size="15" font-weight="750" fill="#101422">Python</text>
+<rect x="235.2" y="19" width="111.0" height="29" rx="5" fill="#0969da"/>
+<text x="244.2" y="39" font-size="15" font-weight="750" fill="#101422">JavaScript</text>
+<rect x="353.2" y="19" width="111.0" height="29" rx="5" fill="#0969da"/>
+<text x="362.2" y="39" font-size="15" font-weight="750" fill="#101422">TypeScript</text>
+<rect x="471.2" y="19" width="111.0" height="29" rx="5" fill="#0969da"/>
+<text x="480.2" y="39" font-size="15" font-weight="750" fill="#101422">PowerShell</text>
+<rect x="589.2" y="19" width="46.6" height="29" rx="5" fill="#0969da"/>
+<text x="598.2" y="39" font-size="15" font-weight="750" fill="#101422">SQL</text>
+<path d="M16 57H764" stroke="#eaeef2"/>
+<rect x="17" y="71" width="4" height="19" rx="2" fill="#8250df"/>
+<text x="29" y="86" font-size="14" font-weight="700" fill="#8250df">FRONTEND</text>
+<rect x="154.0" y="66" width="65.0" height="29" rx="5" fill="#8250df"/>
+<text x="163" y="86" font-size="15" font-weight="750" fill="#101422">HTML5</text>
+<rect x="226.0" y="66" width="55.8" height="29" rx="5" fill="#8250df"/>
+<text x="235.0" y="86" font-size="15" font-weight="750" fill="#101422">CSS3</text>
+<rect x="288.8" y="66" width="101.8" height="29" rx="5" fill="#8250df"/>
+<text x="297.8" y="86" font-size="15" font-weight="750" fill="#101422">Bootstrap</text>
+<rect x="397.6" y="66" width="65.0" height="29" rx="5" fill="#8250df"/>
+<text x="406.6" y="86" font-size="15" font-weight="750" fill="#101422">React</text>
+<rect x="469.6" y="66" width="83.4" height="29" rx="5" fill="#8250df"/>
+<text x="478.6" y="86" font-size="15" font-weight="750" fill="#101422">Next.js</text>
+<rect x="560.0" y="66" width="55.8" height="29" rx="5" fill="#8250df"/>
+<text x="569.0" y="86" font-size="15" font-weight="750" fill="#101422">Vite</text>
+<rect x="622.8" y="66" width="129.4" height="29" rx="5" fill="#8250df"/>
+<text x="631.8" y="86" font-size="15" font-weight="750" fill="#101422">Tailwind CSS</text>
+<path d="M16 104H764" stroke="#eaeef2"/>
+<rect x="17" y="118" width="4" height="19" rx="2" fill="#1a7f37"/>
+<text x="29" y="133" font-size="14" font-weight="700" fill="#1a7f37">BACKEND / API</text>
+<rect x="154.0" y="113" width="83.4" height="29" rx="5" fill="#1a7f37"/>
+<text x="163" y="133" font-size="15" font-weight="750" fill="#101422">Node.js</text>
+<rect x="244.4" y="113" width="83.4" height="29" rx="5" fill="#1a7f37"/>
+<text x="253.4" y="133" font-size="15" font-weight="750" fill="#101422">Express</text>
+<rect x="334.8" y="113" width="101.8" height="29" rx="5" fill="#1a7f37"/>
+<text x="343.8" y="133" font-size="15" font-weight="750" fill="#101422">REST APIs</text>
+<rect x="443.6" y="113" width="83.4" height="29" rx="5" fill="#1a7f37"/>
+<text x="452.6" y="133" font-size="15" font-weight="750" fill="#101422">Postman</text>
+<path d="M16 151H764" stroke="#eaeef2"/>
+<rect x="17" y="165" width="4" height="19" rx="2" fill="#4d7c0f"/>
+<text x="29" y="180" font-size="14" font-weight="700" fill="#4d7c0f">DATA</text>
+<rect x="154.0" y="160" width="74.2" height="29" rx="5" fill="#4d7c0f"/>
+<text x="163" y="180" font-size="15" font-weight="750" fill="#101422">SQLite</text>
+<rect x="235.2" y="160" width="120.2" height="29" rx="5" fill="#4d7c0f"/>
+<text x="244.2" y="180" font-size="15" font-weight="750" fill="#101422">Drizzle ORM</text>
+<rect x="362.4" y="160" width="111.0" height="29" rx="5" fill="#4d7c0f"/>
+<text x="371.4" y="180" font-size="15" font-weight="750" fill="#101422">PostgreSQL</text>
+<rect x="480.4" y="160" width="65.0" height="29" rx="5" fill="#4d7c0f"/>
+<text x="489.4" y="180" font-size="15" font-weight="750" fill="#101422">MySQL</text>
+<path d="M16 198H764" stroke="#eaeef2"/>
+<rect x="17" y="212" width="4" height="19" rx="2" fill="#9a6700"/>
+<text x="29" y="227" font-size="14" font-weight="700" fill="#9a6700">DEV WORKFLOW</text>
+<rect x="154.0" y="207" width="65.0" height="29" rx="5" fill="#9a6700"/>
+<text x="163" y="227" font-size="15" font-weight="750" fill="#101422">Linux</text>
+<rect x="226.0" y="207" width="166.2" height="29" rx="5" fill="#9a6700"/>
+<text x="235.0" y="227" font-size="15" font-weight="750" fill="#101422">Windows Terminal</text>
+<rect x="399.2" y="207" width="46.6" height="29" rx="5" fill="#9a6700"/>
+<text x="408.2" y="227" font-size="15" font-weight="750" fill="#101422">Git</text>
+<rect x="452.8" y="207" width="74.2" height="29" rx="5" fill="#9a6700"/>
+<text x="461.8" y="227" font-size="15" font-weight="750" fill="#101422">GitHub</text>
+<rect x="534.0" y="207" width="83.4" height="29" rx="5" fill="#9a6700"/>
+<text x="543.0" y="227" font-size="15" font-weight="750" fill="#101422">VS Code</text>
+<rect x="624.4" y="207" width="46.6" height="29" rx="5" fill="#9a6700"/>
+<text x="633.4" y="227" font-size="15" font-weight="750" fill="#101422">npm</text>
+<path d="M16 245H764" stroke="#eaeef2"/>
+<rect x="17" y="259" width="4" height="19" rx="2" fill="#bf3989"/>
+<text x="29" y="274" font-size="14" font-weight="700" fill="#bf3989">TEST / DEPLOY</text>
+<rect x="154.0" y="254" width="74.2" height="29" rx="5" fill="#bf3989"/>
+<text x="163" y="274" font-size="15" font-weight="750" fill="#101422">Docker</text>
+<rect x="235.2" y="254" width="111.0" height="29" rx="5" fill="#bf3989"/>
+<text x="244.2" y="274" font-size="15" font-weight="750" fill="#101422">Playwright</text>
+<rect x="353.2" y="254" width="74.2" height="29" rx="5" fill="#bf3989"/>
+<text x="362.2" y="274" font-size="15" font-weight="750" fill="#101422">Vercel</text>
+<rect x="434.4" y="254" width="111.0" height="29" rx="5" fill="#bf3989"/>
+<text x="443.4" y="274" font-size="15" font-weight="750" fill="#101422">Cloudflare</text>
+</g>
+</svg>
